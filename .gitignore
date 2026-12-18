@@ -7,9 +7,12 @@
 # VitePress
 docs/.vitepress/cache
 docs/.vitepress/dist
+.vitepress*.log
 
 # Misc
 .DS_Store
+Thumbs.db
+desktop.ini
 .env.local
 .env.development.local
 .env.test.local

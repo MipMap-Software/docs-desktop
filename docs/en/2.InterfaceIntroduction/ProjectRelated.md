@@ -5,41 +5,42 @@ sidebar_position: 2
 
 ## Project Related
 
-![](/img/en-img/project.png)
+![](/img/en-img/project.jpg)
 
 ---
 
-### Local/Cloud
+### 1. Local/Cloud
 
-![](/img/en-img/localandcloud.png)
+![](/img/en-img/localandcloud.jpg)
 
 - **Local** : Click Local, and only projects stored locally will be displayed on the main interface.
 - **Cloud** : Click Cloud, and only projects uploaded to the cloud space will be displayed on the main interface.
 
 ---
 
-### Project Search
+### 2. Project Search
 
-![](/img/en-img/list1.png) Enter the full project name or keywords to search for projects.
+![](/img/en-img/list1.jpg) Enter the full project name or keywords to search for projects.
 
 ---
 
-### Project Filter
+### 3. Project Filter
 
-> [!tip]The project filter bar will only appear after tags are added in project options.
+> [!tip] Prerequisite
+> The project filter bar will only appear after tags are added in project options.
 
-![](/img/en-img/addtag.png)
+![](/img/en-img/addtag.jpg)
 
-![](/img/en-img/filter.png)Click the filter dropdown to select filter tags.
+![](/img/en-img/filter.jpg)Click the filter dropdown to select filter tags.
 
-![](/img/en-img/tag.png)
+![](/img/en-img/tag.jpg)
 
 - **Tags** ： Click the corresponding tag, and only projects with the selected tag will be displayed on the main interface.
 - **Reset** ：Clear the selected filter conditions.
 
 ---
 
-### Project Sorting
+### 4. Project Sorting
 
 - **Name** : Sort all projects on the main interface alphabetically from A to Z.
 - **Creation Time** : Sort all projects on the main interface from newest to oldest by creation time.
@@ -47,23 +48,23 @@ sidebar_position: 2
 
 ---
 
-### Project Display
+### 5. Project Display
 
-**Card View** : ![](/img/en-img/cardmode.png)Display projects on the main interface in card view.
+**Card View** : ![](/img/en-img/cardmode.jpg)Display projects on the main interface in card view.
 
-**List View** : ![](/img/en-img/listmode.png)Display projects on the main interface in list view.
+**List View** : ![](/img/en-img/listmode.jpg)Display projects on the main interface in list view.
 
-**Project Status** : ![](/img/en-img/image32.png)![](/img/en-img/image33.png)![](/img/en-img/image34.png)![](/img/en-img/image35.png)
+**Project Status** : ![](/img/en-img/image32.jpg)![](/img/en-img/image33.jpg)![](/img/en-img/image34.jpg)![](/img/en-img/image35.jpg)
 
 Waiting, Running, Stopped, Error.
 
-**Project Outputs** : ![](/img/en-img/image36.png)![](/img/en-img/image37.png)
+**Project Outputs** : ![](/img/en-img/image36.jpg)![](/img/en-img/image37.jpg)
 
 AT (Aerial Triangulation only), 2D (2D outputs available), 3D (3D outputs available), GS (Gaussian Splatting outputs available).
 
 ---
 
-### Multi-select for Projects
+### 6. Multi-select for Projects
 
 - **Single Selection** : Click a project card to select a project.
 - **Select All** : Select all projects.
@@ -71,33 +72,33 @@ AT (Aerial Triangulation only), 2D (2D outputs available), 3D (3D outputs availa
 - **Export Project** : Export selected projects to the specified folder in `mprj` format.
 - **Delete Project** : Delete the selected projects.
 
-![](/img/en-img/select.png)
+![](/img/en-img/select.jpg)
 
 ---
 
-### Import Project
+### 7. Import Project
 
-![](/img/en-img/image39.png) Select an `mprj` project file to import it into the project list.
+![](/img/en-img/image39.jpg) Select an `mprj` project file to import it into the project list.
 
-Available for [**Multi-Device Project Migration**](../8.Cloud/MultiDeviceProjectMigration#local-project-export-and-import)
-
----
-
-### Refresh Projects
-
-![](/img/en-img/image40.png) Refresh the status of all projects on the main interface.
+Available for [**Multi-Device Project Migration**](../6.Cloud/MultiDeviceProjectMigration#local-project-export-and-import)
 
 ---
 
-### New Project
+### 8. Refresh Projects
 
-![](/img/en-img/newproject.png) Enter the project name and select the corresponding initial task type based on data type.
-
-![](/img/en-img/newproject2.png)
+![](/img/en-img/image40.jpg) Refresh the status of all projects on the main interface.
 
 ---
 
-### Project Options
+### 9. New Project
+
+![](/img/en-img/newproject.jpg) Enter the project name and select the corresponding initial task type based on data type.
+
+![](/img/en-img/newproject2.jpg)
+
+---
+
+### 10. Project Options
 
 - **Copy** : Copy parameters and aerial triangulation outputs of the current project.
 - **Export** : Export the current project to the specified folder in `mprj` format.
@@ -107,4 +108,4 @@ Available for [**Multi-Device Project Migration**](../8.Cloud/MultiDeviceProject
 - **Download to Local** : Download the cloud-stored project to local disk.
 - **Delete** : Delete the current project.
 
-![](/img/en-img/opt.png)
+![](/img/en-img/opt.jpg)
