@@ -1,13 +1,15 @@
 :root {
-  --vp-c-brand-1: #2e8555;
-  --vp-c-brand-2: #33925d;
-  --vp-c-brand-3: #359962;
+  --vp-c-brand-1: #0284c7;
+  --vp-c-brand-2: #0ea5e9;
+  --vp-c-brand-3: #0b7fb0;
+  --vp-c-brand-soft: rgba(56, 189, 248, 0.14);
 }
 
 .dark {
-  --vp-c-brand-1: #25c2a0;
-  --vp-c-brand-2: #29d5b0;
-  --vp-c-brand-3: #32d8b4;
+  --vp-c-brand-1: #38bdf8;
+  --vp-c-brand-2: #5ed0fb;
+  --vp-c-brand-3: #1fa6e0;
+  --vp-c-brand-soft: rgba(56, 189, 248, 0.16);
 }
 
 /* 默认：段落内图片按行内处理 */
@@ -42,7 +44,7 @@
   padding: 10px 20px;
   background-color: #54d0ec26;
   border-radius: 5px;
-  border-left: 4px solid #4cb3d4;
+  border-left: 4px solid #38bdf8;
 }
 
 .VPNavBar.has-sidebar .divider{
@@ -69,14 +71,164 @@
 
 /* 定义标注文本块的颜色 */
 .custom-block.tip {
-  --vp-custom-block-tip-bg: #dafbe1a9;
+  --vp-custom-block-tip-bg: #ddf3fda9;
 }
 
 .dark .custom-block.tip {
-  --vp-custom-block-tip-bg: #0f532333;
+  --vp-custom-block-tip-bg: #0b3a5333;
 }
 
 /* 提示框文字大小与正文一致 */
 .custom-block {
   font-size: inherit;
 }
+
+:root {
+  /* 左侧导航宽度 */
+  --vp-sidebar-width: 250px;
+
+  /* 页面最大宽度 */
+  --vp-layout-max-width: 1600px;
+}
+.VPSidebarItem.is-link.is-active.has-active > .item .text {
+  font-weight: 800;
+}
+
+/* 中间正文区域 */
+.VPDoc.has-aside .content-container {
+  max-width: 820px !important;
+}
+
+/* 右侧页面导航：VitePress 把大纲容器硬编码成 224px（aside 共需 256px）。
+   右栏不够 256px 时大纲会溢出到正文右侧被视口裁切，
+   所以让正文宽度先让位，保证右栏始终拿满 256px */
+@media (min-width: 1280px) {
+  .VPDoc.has-aside .content-container {
+    max-width: min(820px, calc(100vw - var(--vp-sidebar-width, 250px) - 64px - 256px)) !important;
+  }
+}
+
+/* 英文文档标题较长，侧栏与大纲需要更宽 */
+html[lang="en-US"] {
+  --vp-sidebar-width: 300px;
+}
+
+/* 英文标题较长，允许在大纲里换行而不是被裁掉；行距放宽，避免条目拥挤 */
+.VPDocAsideOutline .outline-link {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  height: auto;
+  line-height: 1.45;
+  padding: 5px 0;
+}
+
+.VPDocAsideOutline .outline-title {
+  margin-bottom: 6px;
+}
+
+html[lang="en-US"] .VPDocAsideOutline .outline-link {
+  font-size: 13px;
+}
+
+/* ---------- 支持的设备：可点击卡片（与首页卡片同一套视觉） ---------- */
+.vp-doc .device-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
+  gap: 14px;
+  margin: 22px 0 8px;
+}
+
+.vp-doc .device-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 14px 14px;
+  border: 1px solid #e7e9ea;
+  border-radius: 14px;
+  background: #fff;
+  text-decoration: none !important;
+  transition: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vp-doc .device-card:hover {
+  border-color: #7dd3fc;
+  background: #f8fbfe;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -12px rgba(2, 132, 199, 0.45);
+}
+
+/* 每个 logo 备深浅两版：浅色用墨色版，深色模式切回白字原版，不再垫亮片 */
+.vp-doc .device-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 48px;
+  padding: 0 12px;
+}
+
+.vp-doc .device-logo img {
+  max-width: 130px;
+  max-height: 34px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  filter: none;
+}
+
+.vp-doc .device-logo .dlogo-night { display: none; }
+
+.vp-doc .device-name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  color: #0f1317;
+}
+
+.vp-doc .device-card:hover .device-name {
+  color: #0284c7;
+}
+
+/* 深色模式：卡片深底，logo 换成白字版 */
+.dark .vp-doc .device-card {
+  border-color: #262c31;
+  background: #14181c;
+}
+
+.dark .vp-doc .device-card:hover {
+  border-color: rgba(56, 189, 248, 0.55);
+  background: #161b20;
+  box-shadow: 0 10px 26px -12px rgba(0, 0, 0, 0.6);
+}
+
+.dark .vp-doc .device-logo .dlogo-day { display: none; }
+.dark .vp-doc .device-logo .dlogo-night { display: block; }
+
+.dark .vp-doc .device-name {
+  color: #eef1f4;
+}
+
+.dark .vp-doc .device-card:hover .device-name {
+  color: #38bdf8;
+}
+
+@media (max-width: 640px) {
+  .vp-doc .device-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .vp-doc .device-card {
+    padding: 14px 10px 12px;
+  }
+
+  .vp-doc .device-name {
+    font-size: 13px;
+  }
+}
+
+

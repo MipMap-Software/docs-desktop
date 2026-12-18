@@ -1,4 +1,4 @@
-﻿---
+---
 title: Software Installation
 sidebar_position: 1
 ---
@@ -58,7 +58,7 @@ Double-click the MipMap Desktop.exe installer. You can change the installation d
 
 <div style="display:flex; justify-content:center;">
 
-<img src="/img/en-img/setup.png" width="500">
+<img src="/img/en-img/setup.jpg" width="500">
 
 </div>
 
