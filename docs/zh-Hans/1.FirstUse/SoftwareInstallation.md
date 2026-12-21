@@ -5,7 +5,7 @@ sidebar_position: 1
 
 ## 软件安装
 
-2D/3D/GS重建需要较高的计算资源，为高效稳定重建，参考以下电脑配置。
+2D / 3D / GS 重建需要较高的计算资源，为保证重建过程稳定高效，建议参考以下电脑配置：
 
 <table>
 <colgroup>
@@ -54,11 +54,11 @@ https://developer.nvidia.com/cuda/gpus
 
 ---
 
-双击软件安装包MipMap Desktop.exe，可修改安装目录，点击安装即可。
+双击安装包 `MipMap Desktop.exe`，可根据需要修改安装目录，点击安装即可完成部署。
 
 <div style="display:flex; justify-content:center;">
 
-<img src="/img/cn-img/image3.png" width="500">
+<img src="/img/cn-img/软件安装.jpg" width="500">
 
 </div>
 
